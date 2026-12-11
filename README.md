@@ -16,6 +16,10 @@ The game is played on a classic 3×3 board directly in the terminal. Players can
 - Procedural programming approach.
 - No external dependencies.
 
+## Screenshot
+
+![Gameplay screenshot](assets/gameplay.png)
+
 ## Requirements
 
 - Windows operating system.

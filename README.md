@@ -1,6 +1,7 @@
-# Tic-Tac-Toe
 
-A simple command-line Tic-Tac-Toe game written in C# using procedural programming.
+# CLI Tic-Tac-Toe
+
+A lightweight command-line Tic-Tac-Toe game written in C# using procedural programming.
 
 ## Overview
 
@@ -8,56 +9,77 @@ The game is played on a classic 3×3 board directly in the terminal. Players can
 
 ## Features
 
-- **Single-player mode** – Play against the computer.
-- **Two-player mode** – Play against another player locally.
-- Command-line interface (CLI).
+- Single-player mode — play against the computer.
+- Two-player mode — play against another player locally.
+- Interactive command-line interface.
 - Classic Tic-Tac-Toe rules.
 - Procedural programming approach.
 - No external dependencies.
 
 ## Requirements
 
-- C# compiler (`csc`)
-- Compatible .NET runtime
+- Windows operating system.
+- C# compiler (`csc`) available in the system PATH.
+- Compatible .NET runtime.
 
 ## Getting Started
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
-cd REPOSITORY
+git clone https://github.com/borisrudic/CLI-Tic-Tac-Toe.git
+cd CLI-Tic-Tac-Toe
 ```
 
-Compile the source code:
+### 2. Compile the source code
 
 ```bash
 csc main.cs
 ```
 
-Run the game on Windows using Git Bash:
+This command generates the `main.exe` executable.
+
+### 3. Run the game
+
+**Git Bash:**
 
 ```bash
 ./main.exe
 ```
 
+**PowerShell:**
+
+```powershell
+.\main.exe
+```
+
+**Command Prompt:**
+
+```cmd
+main.exe
+```
+
 ## Game Rules
 
-- Players take turns placing X or O on a 3×3 board.
-- The first player to place three matching symbols in a horizontal, vertical, or diagonal line wins.
-- If all positions are filled without a winner, the game ends in a draw.
+1. The game is played on a 3×3 board.
+2. Players take turns placing `X` or `O` in an empty position.
+3. The first player to place three matching symbols in a horizontal, vertical, or diagonal line wins.
+4. If all positions are occupied without a winner, the game ends in a draw.
 
 ## Technologies
 
 - C#
+- .NET
 - Procedural programming
-- Command-line interface
+- Command-line interface (CLI)
 
 ## Project Structure
 
 ```text
-TicTacToe/
-├── main.cs
-├── .gitignore
-└── README.md
+CLI-Tic-Tac-Toe/
+├── main.cs       # Game source code
+├── .gitignore    # Git ignore rules
+└── README.md     # Project documentation
 ```
+
+Compiled executables are excluded from version control and can be generated locally by compiling the source code.

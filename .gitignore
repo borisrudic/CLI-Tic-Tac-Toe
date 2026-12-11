@@ -1,0 +1,11 @@
+# Compiled files
+*.exe
+*.dll
+*.pdb
+
+# Build directories
+bin/
+obj/
+
+# Visual Studio
+.vs/

@@ -3,9 +3,17 @@
 *.dll
 *.pdb
 
-# Build directories
+# Build and publish directories
 bin/
 obj/
+publish/
+artifacts/
 
-# Visual Studio
+# IDE settings
 .vs/
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.suo

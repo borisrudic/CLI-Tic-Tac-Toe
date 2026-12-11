@@ -20,11 +20,19 @@ The game is played on a classic 3×3 board directly in the terminal. Players can
 
 ![Gameplay screenshot](assets/gameplay.png)
 
+## Download
+
+Download the latest standalone Windows x64 executable from the [Releases](https://github.com/borisrudic/CLI-Tic-Tac-Toe/releases/latest) page.
+
+No compilation or additional .NET installation is required to run the standalone executable.
+
 ## Requirements
 
-- Windows operating system.
-- C# compiler (`csc`) available in the system PATH.
-- Compatible .NET runtime.
+To build and run the game from source:
+
+- .NET 10 SDK.
+- A compatible terminal.
+- Git (optional, for cloning the repository).
 
 ## Getting Started
 
@@ -35,32 +43,42 @@ git clone https://github.com/borisrudic/CLI-Tic-Tac-Toe.git
 cd CLI-Tic-Tac-Toe
 ```
 
-### 2. Compile the source code
+### 2. Run the game
 
 ```bash
-csc main.cs
+dotnet run --file main.cs
 ```
 
-This command generates the `main.exe` executable.
+The game runs directly in the terminal without requiring a separate project file.
 
-### 3. Run the game
+## Build
+
+To generate a standalone Windows x64 executable, run:
+
+```bash
+dotnet publish main.cs -c Release -r win-x64 --self-contained true -p:PublishAot=false -p:PublishSingleFile=true -o publish
+```
+
+The generated executable is located in the `publish/` directory.
+
+### Run the executable
 
 **Git Bash:**
 
 ```bash
-./main.exe
+./publish/main.exe
 ```
 
 **PowerShell:**
 
 ```powershell
-.\main.exe
+.\publish\main.exe
 ```
 
 **Command Prompt:**
 
 ```cmd
-main.exe
+publish\main.exe
 ```
 
 ## Game Rules
@@ -73,7 +91,7 @@ main.exe
 ## Technologies
 
 - C#
-- .NET
+- .NET 10
 - Procedural programming
 - Command-line interface (CLI)
 
@@ -81,9 +99,18 @@ main.exe
 
 ```text
 CLI-Tic-Tac-Toe/
-├── main.cs       # Game source code
-├── .gitignore    # Git ignore rules
-└── README.md     # Project documentation
+├── assets/
+│   └── gameplay.png  # Gameplay screenshot
+├── main.cs           # Game source code
+├── .gitignore        # Git ignore rules
+├── LICENSE           # MIT License
+└── README.md         # Project documentation
 ```
 
-Compiled executables are excluded from version control and can be generated locally by compiling the source code.
+Compiled executables and build artifacts are excluded from version control. Precompiled executables are distributed through GitHub Releases.
+
+## License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
